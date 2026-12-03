@@ -19,4 +19,4 @@ Email the research administrator at erictechnicalwriter@gmail.com. Use subject P
 ## Questions, incidents and updates
 Report privacy concerns through the designated privacy contact. Investigate suspected disclosures, contain access, assess notification obligations, document remediation and notify affected people or authorities where required. Publish material policy changes with version and date. This policy is not a claim of compliance with every jurisdiction's privacy law.
 
-Designated privacy contact: erictechnicalwriter@gmail.com. Public release authorized; separate hosting implementation pending.
+Designated privacy contact: erictechnicalwriter@gmail.com. Public release authorized.
