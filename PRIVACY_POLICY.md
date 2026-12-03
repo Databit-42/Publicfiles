@@ -1,8 +1,11 @@
 # Research Privacy Policy
 
-Version: 1.2.0
+Version: 1.3.0
 Approved: 2026-12-02
 Applies to independent research projects governed by ResearchGovernance.
+
+## Privacy standard
+We voluntarily apply GDPR core privacy principles and the most protective relevant privacy requirements identified through jurisdictional assessment, where compatible with binding law. We document processing purposes and appropriate lawful bases, minimize collection and assess risks and international transfers before new processing. This commitment is not a certification of legal compliance.
 
 ## Purpose and collection
 We collect personal information only for research, information verification, reviewer recruitment and necessary research administration. We minimize collection and avoid sensitive personal information unless necessary, lawfully authorized and separately assessed. Information may originate from public professional sources, direct correspondence or voluntary contributions. Public availability does not remove privacy protections.
@@ -17,6 +20,9 @@ Our default retention periods are 90 days for unnecessary information after decl
 
 ## Access, correction and Delete My Personal Information
 Email the research administrator at erictechnicalwriter@gmail.com. Use subject Privacy Request or Delete Me; describe the information and requested action without sending identity documents or unnecessary sensitive details. We acknowledge requests as soon as practicable, verify identity proportionately, identify relevant active records, restrict processing as appropriate, correct or delete eligible information, and confirm the outcome. Aim to respond within 30 calendar days or sooner where applicable law requires; explain any necessary extension. Where retention is legally required or a justified research-integrity exception applies, explain the reason and restrict use. Remove eligible data from active systems and arrange expiry or removal from backups under their retention schedules; prevent restoration from reintroducing deleted records. We cannot erase independent third-party publications or guarantee immediate removal from provider-controlled backups. Preserve only a minimal nonidentifying audit record where feasible. Applicable statutory rights remain unaffected.
+
+## Additional rights and appeals
+Where applicable, individuals may request restriction, object to processing, withdraw consent, obtain portable data or exercise other statutory rights. We aim to extend these protections voluntarily where feasible and lawful. If a request is denied, email the designated contact with subject Privacy Appeal. We will reconsider the decision and aim to respond within 30 calendar days or sooner where required, explain the outcome and identify applicable complaint avenues. Statutory complaint rights are unaffected. We apply the shortest applicable response deadline, including calendar-month deadlines where relevant.
 
 ## Questions, incidents and updates
 Report privacy concerns through the designated privacy contact. Investigate suspected disclosures, contain access, assess notification obligations, document remediation and notify affected people or authorities where required. Publish material policy changes with version and date. This policy is not a claim of compliance with every jurisdiction's privacy law.
