@@ -1,6 +1,6 @@
 # Research Privacy Policy
 
-Version: 1.1.0
+Version: 1.2.0
 Approved: 2026-12-02
 Applies to independent research projects governed by ResearchGovernance.
 
@@ -12,6 +12,8 @@ We do not sell, rent, trade or give away personal information for unrelated purp
 
 ## Protection and retention
 We separate identifying information from research registers, use access-controlled storage, minimize access, and protect transfers and backups. We avoid unnecessary personal information in AI processing, version control, filenames, metadata and public outputs. We retain information only while necessary for the stated purposes or applicable legal and research integrity obligations; review necessity at project closure and periodically thereafter. No security system guarantees absolute protection.
+
+Our default retention periods are 90 days for unnecessary information after declined invitations, six months after final unanswered invitations, 12 months after last meaningful prospective reviewer activity (then reassess), and 12 months after project closure for participating reviewer contacts and routine correspondence. Substantive conflict correspondence and financial records may be retained for seven years subject to necessity and applicable obligations. Consent records remain while authorized material is in use; privacy request records are minimized and retained for three years after resolution, incident records for five years subject to applicable obligations, temporary personal working files for 30 days after their purpose ends, and identity verification information is deleted promptly after verification. Lawful and necessary research evidence, scholarly citations and appropriately de-identified data may be retained indefinitely. Documented legal, contractual and research-integrity exceptions may apply; review necessity periodically.
 
 ## Access, correction and Delete My Personal Information
 Email the research administrator at erictechnicalwriter@gmail.com. Use subject Privacy Request or Delete Me; describe the information and requested action without sending identity documents or unnecessary sensitive details. We acknowledge requests as soon as practicable, verify identity proportionately, identify relevant active records, restrict processing as appropriate, correct or delete eligible information, and confirm the outcome. Aim to respond within 30 calendar days or sooner where applicable law requires; explain any necessary extension. Where retention is legally required or a justified research-integrity exception applies, explain the reason and restrict use. Remove eligible data from active systems and arrange expiry or removal from backups under their retention schedules; prevent restoration from reintroducing deleted records. We cannot erase independent third-party publications or guarantee immediate removal from provider-controlled backups. Preserve only a minimal nonidentifying audit record where feasible. Applicable statutory rights remain unaffected.
